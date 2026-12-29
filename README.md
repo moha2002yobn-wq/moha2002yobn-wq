@@ -2,6 +2,12 @@
 
 **Frontend developer and software engineering student in Tripoli, Libya. I build mobile interfaces with Flutter and web interfaces with React and Next.js.**
 
+## Featured project
+
+### [LY Transfer](https://github.com/moha2002yobn-wq/ly-transfer), a money transfer demo app
+
+An Android app built with Flutter, Riverpod and Dio, following MVVM. It covers sign in, IBAN lookup, transfers, beneficiaries and history, with tests for the main flows.
+
 ## What I'm building
 
 ### Maladh, a property booking platform
@@ -20,7 +26,7 @@ In development. I handle the planning, design, frontend and backend.
 
 ## Live work
 
-- **[North Africa Insurance](https://noai.ly):** the company's website, developed with React, Next.js and Tailwind CSS.
+- **[North Africa Insurance](https://noai.ly):** the company's website, developed with React and Vite. I'm now building a new version with Next.js.
 
 ## Tech stack
 
@@ -34,10 +40,3 @@ In development. I handle the planning, design, frontend and backend.
 - **Web:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Radix UI, Recharts
 - **Other languages:** C++, C#
 - **Also:** UI design and print design
-
-<!-- Fill in the links, then delete this line and the closing one below to show the section.
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/YOUR-NAME
-- Email: your@email.com
--->
